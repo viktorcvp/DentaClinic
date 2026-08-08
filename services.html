@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги — DentaClinic | Современная стоматология</title>
+  <meta name="description" content="Полный спектр стоматологических услуг: терапия, хирургия, ортодонтия, отбеливание, протезирование и детская стоматология.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { inter: ['Inter', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+  <!-- ===================== MENU ===================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="index.html" class="flex items-center gap-2 group">
+          <div class="w-9 h-9 bg-teal-600 rounded-lg flex items-center justify-center text-white font-bold text-lg group-hover:bg-teal-700 transition">D</div>
+          <span class="text-xl font-bold text-slate-800">Denta<span class="text-teal-600">Clinic</span></span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-sm font-medium text-slate-600 hover:text-teal-600 transition">Главная</a>
+          <a href="services.html" class="text-sm font-medium text-teal-600 transition">Услуги</a>
+          <a href="doctors.html" class="text-sm font-medium text-slate-600 hover:text-teal-600 transition">Врачи</a>
+          <a href="prices.html" class="text-sm font-medium text-slate-600 hover:text-teal-600 transition">Цены</a>
+          <a href="contacts.html" class="text-sm font-medium text-slate-600 hover:text-teal-600 transition">Контакты</a>
+          <a href="contacts.html" class="inline-flex items-center px-5 py-2.5 bg-teal-600 text-white text-sm font-medium rounded-lg hover:bg-teal-700 transition">Записаться</a>
+        </nav>
+        <button @click="open = !open" class="md:hidden p-2 text-slate-600 hover:text-teal-600" aria-label="Меню">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <div x-data="{ open: false }" x-show="open" x-transition class="md:hidden border-t border-slate-100 pb-4">
+        <nav class="flex flex-col gap-1 pt-2">
+          <a href="index.html" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-600 rounded-lg hover:bg-slate-50">Главная</a>
+          <a href="services.html" class="px-3 py-2 text-sm font-medium text-teal-600 rounded-lg hover:bg-slate-50">Услуги</a>
+          <a href="doctors.html" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-600 rounded-lg hover:bg-slate-50">Врачи</a>
+          <a href="prices.html" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-600 rounded-lg hover:bg-slate-50">Цены</a>
+          <a href="contacts.html" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-600 rounded-lg hover:bg-slate-50">Контакты</a>
+          <a href="contacts.html" class="mt-2 inline-flex items-center justify-center px-5 py-2.5 bg-teal-600 text-white text-sm font-medium rounded-lg hover:bg-teal-700 transition">Записаться</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HEADER PAGE ===================== -->
+  <section class="bg-gradient-to-br from-teal-600 to-blue-600 py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Наши услуги</h1>
+      <p class="text-lg text-teal-100 max-w-2xl mx-auto">Полный спектр стоматологических услуг для всей семьи с применением современных технологий.</p>
+    </div>
+  </section>
+
+  <!-- ===================== СЕТКА УСЛУГ ===================== -->
+  <section class="py-16 md:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Терапия -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg transition group">
+          <div class="w-14 h-14 bg-teal-50 rounded-xl flex items-center justify-center text-teal-600 mb-6 group-hover:bg-teal-600 group-hover:text-white transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Терапия</h3>
+          <p class="text-slate-600 mb-6 leading-relaxed">Лечение кариеса, пульпита, реставрация зубов современыми фотополимерными материалами.</p>
+          <a href="contacts.html" class="inline-flex items-center text-teal-600 font-medium hover:text-teal-700 transition">Подробнее <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <!-- Хирургия -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg transition group">
+          <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Хирургия</h3>
+          <p class="text-slate-600 mb-6 leading-relaxed">Удаление зубов, имплантация, костная пластика и сложные хирургические вмешательства под наркозом.</p>
+          <a href="contacts.html" class="inline-flex items-center text-teal-600 font-medium hover:text-teal-700 transition">Подробнее <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <!-- Ортодонтия -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg transition group">
+          <div class="w-14 h-14 bg-teal-50 rounded-xl flex items-center justify-center text-teal-600 mb-6 group-hover:bg-teal-600 group-hover:text-white transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Ортодонтия</h3>
+          <p class="text-slate-600 mb-6 leading-relaxed">Исправление прикуса брекетами, элайнерами и другими системами для идеальной улыбки.</p>
+          <a href="contacts.html" class="inline-flex items-center text-teal-600 font-medium hover:text-teal-700 transition">Подробнее <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <!-- Отбеливание -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg transition group">
+          <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Отбеливание</h3>
+          <p class="text-slate-600 mb-6 leading-relaxed">Профессиональное отбеливание зубов за один визит. Безопасные протоколы и устойчивый результат.</p>
+          <a href="contacts.html" class="inline-flex items-center text-teal-600 font-medium hover:text-teal-700 transition">Подробнее <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <!-- Протезирование -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg transition group">
+          <div class="w-14 h-14 bg-teal-50 rounded-xl flex items-center justify-center text-teal-600 mb-6 group-hover:bg-teal-600 group-hover:text-white transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Протезирование</h3>
+          <p class="text-slate-600 mb-6 leading-relaxed">Керамические виниры, коронки, мостовидные протезы и съёмные протезы из современных материалов.</p>
+          <a href="contacts.html" class="inline-flex items-center text-teal-600 font-medium hover:text-teal-700 transition">Подробнее <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <!-- Детская стоматология -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg transition group">
+          <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Детская стоматология</h3>
+          <p class="text-slate-600 mb-6 leading-relaxed">Атмосфера доверия, безболезненное лечение и профилактика для маленьких пациентов.</p>
+          <a href="contacts.html" class="inline-flex items-center text-teal-600 font-medium hover:text-teal-700 transition">Подробнее <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-slate-900 text-slate-300 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-teal-600 rounded-lg flex items-center justify-center text-white font-bold text-sm">D</div>
+          <span class="text-lg font-bold text-white">Denta<span class="text-teal-400">Clinic</span></span>
+        </div>
+        <nav class="flex flex-wrap justify-center gap-6 text-sm">
+          <a href="index.html" class="hover:text-white transition">Главная</a>
+          <a href="services.html" class="hover:text-white transition">Услуги</a>
+          <a href="doctors.html" class="hover:text-white transition">Врачи</a>
+          <a href="prices.html" class="hover:text-white transition">Цены</a>
+          <a href="contacts.html" class="hover:text-white transition">Контакты</a>
+          <a href="#" class="hover:text-white transition">Политика конфиденциальности</a>
+        </nav>
+        <p class="text-sm text-slate-500">&copy; 2026 DentaClinic. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
